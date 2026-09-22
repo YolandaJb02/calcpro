@@ -1,0 +1,1 @@
+Calc Pro is a web-based calculator that performs standard arithmetic operations through a clean, interactive interface. It was built to practice core front-end fundamentals — DOM manipulation, event handling, and responsive UI design — without relying on any external libraries or frameworks.
